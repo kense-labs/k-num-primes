@@ -1,6 +1,6 @@
 # k-num-primes
 
-K0172 · 素数筛选 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0172 · 素数筛选 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 埃拉托斯特尼素数筛(范围 0..512)，按升序返回不超过 limit 的全部素数与计数，并与试除法素性判定相互校验。
 
@@ -11,7 +11,7 @@ K0172 · 素数筛选 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import num_primes;`：
 
 ```sh
-k add kense-labs/k-num-primes --version "^0.1.0"
+k add kense-labs/k-num-primes --version "^0.1.1"
 k lock
 k audit
 ```
