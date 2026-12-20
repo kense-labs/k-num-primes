@@ -1,4 +1,4 @@
-namespace core;
+namespace num_primes_core;
 import std;
 
 fn trial_is_prime(n: i64) -> bool {

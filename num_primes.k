@@ -1,6 +1,6 @@
 namespace num_primes;
 import std;
-import .internal.core;
+import .internal.num_primes_core;
 
 struct PrimeSummary {
     count:   i64 = 0,
@@ -13,7 +13,7 @@ fn primes_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn is_prime(n: i64) -> bool {
-    return core::trial_is_prime(n);
+    return num_primes_core::trial_is_prime(n);
 }
 
 fn sieve(limit: i64, out_primes: i64[>..]&, count: i64&) -> i64 {
@@ -25,7 +25,7 @@ fn sieve(limit: i64, out_primes: i64[>..]&, count: i64&) -> i64 {
         return 0;
     }
     var comp: bool[513] = [false; 513];
-    core::mark_composites(comp, limit);
+    num_primes_core::mark_composites(comp, limit);
     for n in 2..limit + 1 {
         if !comp[n] {
             out_primes.push(n);
