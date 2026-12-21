@@ -7,16 +7,16 @@ struct PrimeSummary {
     largest: i64 = 0,
 }
 
-fn primes_diagnostic(rc: i64) -> const u8[:] {
+inline fn primes_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "sieve limit out of range 0..512";
 }
 
-fn is_prime(n: i64) -> bool {
+inline fn is_prime(n: i64) -> bool {
     return num_primes_core::trial_is_prime(n);
 }
 
-fn sieve(limit: i64, out_primes: i64[>..]&, count: i64&) -> i64 {
+inline fn sieve(limit: i64, out_primes: i64[>..]&, count: i64&) -> i64 {
     count = 0;
     if limit < 0 || limit > 512 {
         return 1;

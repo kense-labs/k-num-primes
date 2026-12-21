@@ -1,7 +1,10 @@
 namespace num_primes_core;
 import std;
 
-fn trial_is_prime(n: i64) -> bool {
+inline fn _k_idx(i: i64, n: i64) -> i64 {
+    return if i < 0 { 0 } else if i >= n { n - 1 } else { i };
+}
+inline fn trial_is_prime(n: i64) -> bool {
     if n < 2 { return false; }
     if n == 2 { return true; }
     if (n & 1) == 0 { return false; }
@@ -13,13 +16,13 @@ fn trial_is_prime(n: i64) -> bool {
     return true;
 }
 
-fn mark_composites(comp: bool[513]&, limit: i64) {
+inline fn mark_composites(comp: bool[513]&, limit: i64) {
     var p: i64 = 2;
     while p * p <= limit {
-        if !comp[p] {
+        if !comp[_k_idx(p, 513)] {
             var m = p * p;
             while m <= limit {
-                comp[m] = true;
+                comp[_k_idx(m, 513)] = true;
                 m += p;
             }
         }
