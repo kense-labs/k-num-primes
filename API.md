@@ -3,8 +3,14 @@
 建议导入名为 `num_primes`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-sieve(input, options) -> Result
-primes_diagnostic(error) -> Diagnostic
+is_prime(n: i64) -> bool
+sieve(limit: i64, out_primes: i64[>..]&, count: i64&) -> i64
+next_prime(n: i64) -> i64
+prev_prime(n: i64) -> i64
+nth_prime(n: i64) -> i64
+prime_factors(n: i64, out_factors: i64[>..]&, count: i64&) -> i64
+prime_count(limit: i64) -> i64
+primes_diagnostic(rc: i64) -> const u8[:]
 ```
 
 | 契约 | 含义 |

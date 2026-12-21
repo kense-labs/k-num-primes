@@ -2,6 +2,12 @@
 
 All notable changes to `k-num-primes` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-21
+
+### Added
+- Added `next_prime`, `prev_prime`, `nth_prime`, `prime_factors`, and `prime_count` to `num_primes`.
+- Expanded `tests/e2e.k` and `verification/model.k` to cover all new prime operations.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification
