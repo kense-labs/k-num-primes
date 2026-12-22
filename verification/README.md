@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `3a57908840810a06c5679984c49ca3d56f8f0819`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `bdc3997eca87858318a52706a1708fcea5e63601`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为埃拉托斯特尼素数筛(范围 0..512)，按升序返回不超过 limit 的全部素数与计数，并与试除法素性判定相互校验。
-- [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 12 个，为假的有 4 个。
+- [独立判据及枚举](model.k) 生成 25 个观察值，期望为真的有 21 个，为假的有 4 个。
 - 输入边界为边界上限 {-2,-1,0,1,2,3,10,30,100,512,513}，核对合法边界(含 0 与 1 返回空集)、严格递增与全部素性。
-- 契约文件 SHA-256 为 `e018c872a03aab725867dfeadfecb09738f3d439fa9a5f8beff7681d4d76b217`。
+- 契约文件 SHA-256 为 `8ebe9088a49682c0a793ae284007edff26d126cc48ce2ad65c171a660aee7126`。
 
 ## 结果
 
 ```text
-states: 31 generated, 16 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=15 Evaluate=15
+states: 49 generated, 25 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=24 Evaluate=24
 VERDICT: PASS
-states: 33 generated, 17 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=16 Evaluate=16
+states: 51 generated, 26 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=25 Evaluate=25
 VERDICT: PASS
 ```
 
