@@ -4,5 +4,12 @@
   "mutant": [
     "if limit < 0 || limit > 512",
     "if limit < 2 || limit > 512"
-  ]
+  ],
+  "verifiedBounds": {
+    "full": 25,
+    "prefix": 24,
+    "previousFull": 16,
+    "previousSource": "3a57908840810a06c5679984c49ca3d56f8f0819",
+    "preservedRowsSha256": "f6e65fec21f961d826cb571bd874615bf4d5362035419e8dbadd10ad1eb9af59"
+  }
 }
